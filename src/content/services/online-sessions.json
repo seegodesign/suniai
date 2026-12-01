@@ -1,4 +1,5 @@
 {
+  "draft": true,
   "title": "Online Sessions",
   "heroImage": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b",
   "tagline": "The same depth of presence — delivered from wherever you are.",
@@ -31,5 +32,6 @@
       "label": "Timezone",
       "value": "Flexible"
     }
-  ]
+  ],
+  "hidden": false
 }
