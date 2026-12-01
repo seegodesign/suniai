@@ -1,4 +1,5 @@
 {
+  "draft": true,
   "title": "Mentorship (1:1)",
   "heroImage": "/images/rose3.webp",
   "tagline": "A dedicated space to slow down, tune in, and be held — guided by the heart.",
@@ -36,5 +37,6 @@
       "label": "3-hour immersion",
       "value": "Holy Motherhood Mentorship + Womb Therapy (inquire for pricing)"
     }
-  ]
+  ],
+  "hidden": false
 }
