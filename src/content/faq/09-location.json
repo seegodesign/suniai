@@ -1,1 +1,6 @@
-{ "question": "Where are you based?", "answer": "I can come to you wherever you are on the island of Kauai, Hawaii. Online sessions are available globally via Zoom or Google Meet.", "category": "Practical", "order": 1 }
+{
+  "question": "Where are you based?",
+  "answer": "I come to you wherever you are on the island of Kauai, Hawaii.",
+  "category": "Practical",
+  "order": 1
+}
