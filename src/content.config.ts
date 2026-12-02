@@ -95,6 +95,9 @@ const about = defineCollection({
 const site = defineCollection({
   loader: glob({ pattern: 'site.json', base: './src/content' }),
   schema: z.object({
+    maintenanceMode: z.boolean().optional().default(false),
+    maintenanceHeading: z.string().optional().default(''),
+    maintenanceMessage: z.string().optional().default("We're tending to our website with care. Please check back soon. In the meantime, you're welcome to reach out directly."),
     brandName: z.string().optional().default('Suniai'),
     footerDescription: z.string(),
     footerLinks: z.array(z.object({ label: z.string(), href: z.string() })).optional().default([]),

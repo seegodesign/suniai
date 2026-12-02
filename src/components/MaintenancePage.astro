@@ -1,0 +1,43 @@
+---
+import { Image } from 'astro:assets';
+import suniaiLogo from '../assets/suniai-logo.png';
+
+interface Props {
+  brandName: string;
+  heading: string;
+  message: string;
+  email: string;
+}
+
+const { brandName, heading, message, email } = Astro.props;
+---
+
+<main class="relative isolate flex min-h-dvh flex-1 items-center justify-center overflow-hidden px-6 py-16" data-maintenance-page>
+  <img
+    src="/images/rose3.webp"
+    alt=""
+    aria-hidden="true"
+    class="absolute inset-0 -z-20 h-full w-full object-cover"
+  />
+  <div class="absolute inset-0 -z-10 bg-cream/95"></div>
+
+  <div class="w-full max-w-xl text-center">
+    <Image
+      src={suniaiLogo}
+      alt={brandName}
+      width={240}
+      height={80}
+      loading="eager"
+      class="mx-auto mb-14 h-auto w-48 sm:w-60"
+    />
+    {heading && <h1 class="mb-6 text-6xl text-bark sm:text-7xl">{heading}</h1>}
+    <p class="mx-auto max-w-md whitespace-pre-line text-base leading-relaxed text-bark/80 sm:text-lg">{message}</p>
+    <a
+      href={`mailto:${email}`}
+      class="mt-9 inline-flex rounded-full bg-bark px-8 py-3.5 font-medium text-cream transition-colors hover:bg-bark/85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bark"
+    >
+      Get in touch
+    </a>
+    <p class="mt-5 break-words text-sm text-bark/70">{email}</p>
+  </div>
+</main>

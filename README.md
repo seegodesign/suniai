@@ -1,5 +1,17 @@
 # Astro Starter Kit: Basics
 
+## Maintenance mode
+
+Open `/admin/`, then **Site Settings → General & Maintenance**. Toggle
+**Maintenance mode** and save/publish the change. The setting takes effect after
+the static site rebuilds and deploys. Switch it off and publish again to restore
+the normal site.
+
+The maintenance heading and message are editable in the same settings. The page
+uses the footer email for its contact link and can be previewed at `/maintenance/`.
+While enabled, public pages show the maintenance screen and the admin remains
+accessible.
+
 ```sh
 npm create astro@latest -- --template basics
 ```

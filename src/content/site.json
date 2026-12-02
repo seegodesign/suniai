@@ -1,4 +1,7 @@
 {
+  "maintenanceMode": true,
+  "maintenanceHeading": "",
+  "maintenanceMessage": "This site is undergoing maintenance. Please check back soon. In the meantime, you're welcome to reach out directly.",
   "brandName": "Suniai",
   "footerDescription": "Holistic mentorship, mind-body work, and therapeutic massage — helping you return to yourself.",
   "footerLinks": [
